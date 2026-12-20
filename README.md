@@ -65,6 +65,16 @@ To use your own, finish the wizard once with `p10k configure`, then copy `~/.p10
 
 If no saved config is found, only Step 1 runs. Open Ghostty, complete the wizard, then run the install command again and answer `N` to the reset question to finish Step 3.
 
+## Optional: Zed editor with the OLED theme
+
+To match the black terminal, install the [Zed](https://zed.dev) editor with the OLED CGA theme:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/andrewpayne68/zed-editor/main/install.sh | bash
+```
+
+It installs Zed with Homebrew (or Zed's own installer), then sets the OLED CGA theme for dark mode, keeping your other Zed settings. See [andrewpayne68/zed-editor](https://github.com/andrewpayne68/zed-editor) for details and the Windows version.
+
 ## Files in this repo
 
 | File | Purpose |
